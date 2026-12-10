@@ -1,0 +1,15 @@
+# firmware and +Drive images: never commit
+*.syx
+*.snap
+*.dgsnap
+*.native
+*.img
+firmware/
+# builds
+third_party/static/
+third_party/capstone/
+vst3/build/
+vst3/release/
+*.log
+*.wav
+vst3/build-release/
